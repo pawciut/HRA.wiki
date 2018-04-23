@@ -2,8 +2,7 @@ Welcome to the HRA wiki!
 
 
 Projekt zakłada utworzenie prototypu asystenta HR.
-
-**Dla kogo**: pracownik firmy, pracownicy działu HR jako administratorzy
+Dla kogo: pracownik firmy, pracownicy działu HR jako administratorzy
 
 Funkcjonalności dla użytkownika:
 * wyświetlenie wymagań/opisu swojego stanowiska
